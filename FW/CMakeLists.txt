@@ -123,6 +123,11 @@ target_link_libraries(${PROJECT_NAME}
   tinyusb_board
 )
 
+# The common code looks at USB setup packets by wrapping TinyUSB's event entry
+# point (common/adapter_tusb.c). GameCube mode needs this to tell a console
+# from a computer and pick the report rate.
+target_link_options(${PROJECT_NAME} PRIVATE "LINKER:--wrap=dcd_event_handler")
+
 # Add the standard include files to the build
 target_include_directories(${PROJECT_NAME} PRIVATE
         ${CMAKE_CURRENT_LIST_DIR}
