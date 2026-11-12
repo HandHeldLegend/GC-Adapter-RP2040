@@ -1,4 +1,4 @@
 {
-    "changelog": "11.12.2026\n Fixes rumble turning on by itself in GameCube mode\n Hold a button for 1 second to change modes\n GameCube and Slippi are now one mode that detects a console or a computer",
+    "changelog": "11.12.2026\n Fixes rumble turning on by itself in GameCube mode\n Hold a button for 1 second to change modes\n GameCube and Slippi are now one mode that detects a console or a computer\n Switch mode: more accurate rumble and smaller fixes\n No more browser pop-up when the adapter is plugged in",
     "fw_version": 12
 }
